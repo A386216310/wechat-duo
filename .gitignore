@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 构建与打包产物（成品发布在 GitHub Releases，不入库）
+build/
+dist/
+_probe/
+
+# 本地素材与验收截图（README 使用的是 docs/images 下整理后的图片）
+_gh/
+shots/
+
+# 日志与个人配置
+*.log
