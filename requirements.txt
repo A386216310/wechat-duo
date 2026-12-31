@@ -1,0 +1,2 @@
+# 运行时唯一依赖：pywebview 6.x（EdgeChromium / WebView2 后端）
+pywebview>=6.0,<7
